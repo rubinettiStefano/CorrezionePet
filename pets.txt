@@ -1,0 +1,10 @@
+Rex,Cane,Pastore Tedesco,5,30.5,0.60,false
+Luna,Gatto,Siamese,2,4.2,0.25,false
+Briciola,Coniglio,Nano,1,1.5,0.15,false
+Fido,Cane,Meticcio,8,15.0,0.45,true
+Oscar,Gatto,Maine Coon,3,7.5,0.30,false
+Puff,Coniglio,Ariete,2,2.0,0.20,false
+Maya,Cane,Golden Retriever,4,28.0,0.55,false
+Leo,Gatto,Europeo,6,5.0,0.28,true
+Fiocco,Coniglio,Testa di Leone,1,1.2,0.12,false
+Zoe,Cane,Bassotto,7,9.0,0.20,false
